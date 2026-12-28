@@ -1,7 +1,7 @@
 
 # Los Ojos del Robot — Sprint 1 
 
-Proyecto para **Ingeniería de Software y Requisitos (ISI 2026-1)** — USACH.
+Proyecto para **Ingeniería de Software y Requisitos (ISI 2026-2)** — USACH.
 Profesor: Ricardo Hasbun
 Sistema de control en lazo cerrado con ESP32, sensor ultrasónico HC-SR04 y módulo relé optoacoplado.
 
