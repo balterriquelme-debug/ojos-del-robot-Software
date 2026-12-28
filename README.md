@@ -2,7 +2,7 @@
 # Los Ojos del Robot — Sprint 1 
 
 Proyecto para **Ingeniería de Software y Requisitos (ISI 2026-1)** — USACH.
-
+Profesor: Ricardo Hasbun
 Sistema de control en lazo cerrado con ESP32, sensor ultrasónico HC-SR04 y módulo relé optoacoplado.
 
 ## Integrantes
@@ -11,18 +11,7 @@ Sistema de control en lazo cerrado con ESP32, sensor ultrasónico HC-SR04 y mód
 - Ignacio Espinoza
 - Fernando Valderrama
 
-# Los Ojos del Robot — Sprint 1 (50%)
 
-Proyecto para **Ingeniería de Software y Requisitos (ISI 2026-1)** — Universidad de Santiago de Chile (USACH).
-Profesor guía: Pablo Fredes.
-
-Sistema de control en lazo cerrado on-off con ESP32, sensor ultrasónico HC-SR04 y módulo relé optoacoplado.
-
-## Integrantes
-- [Nombre 1] — Scrum, requisitos y documentación
-- [Nombre 2] — Hardware, montaje y pruebas físicas
-- [Nombre 3] — Firmware ESP32 (C++ / POO)
-- [Nombre 4] — Control de versiones Git y apoyo en pruebas/HMI
 
 ## Estructura del repositorio
 - `firmware/`: código fuente real probado en el ESP32.
