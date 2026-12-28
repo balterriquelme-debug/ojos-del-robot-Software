@@ -1,0 +1,11 @@
+# Archivos de compilación y editores (Arduino IDE / PlatformIO / VS Code)
+.pio/
+build/
+.vscode/
+
+# Credenciales y archivos temporales
+secrets.h
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
