@@ -14,8 +14,9 @@ Sistema de control en lazo cerrado con ESP32, sensor ultrasónico HC-SR04 y mód
 
 ## Seguimiento del Proyecto (Scrum)
 Puedes revisar el avance del **Sprint 1** (tareas `TK-01` a `TK-07` en *Todo*, *In Progress* y *Done*) en nuestro tablero Kanban:
-- [Ir al tablero en GitHub Projects – Los Ojos del Robot] (https://github.com/users/balterriquelme-debug/projects/3)
+- [Ir al tablero en GitHub Projects – Los Ojos del Robot](https://github.com/users/balterriquelme-debug/projects/3)
 - [Ver lista de Issues (#2 a #8)](https://github.com/balterriquelme-debug/ojos-del-robot-Software/issues)
+  
 ## Estructura del repositorio
 - `firmware/`: código fuente real probado en el ESP32.
 - `evidencias/`: fotografías del montaje, etiqueta del relé, captura del tablero Scrum y log del Monitor Serial.
